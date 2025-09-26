@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nj</title>
+    <style>
+        body {
+            background-color: #000;
+            color: #00ff00;
+            font-family: 'Courier New', monospace;
+            font-size: 11px;
+            line-height: 1.5;
+            white-space: pre-wrap;
+        }
+    </style>
+</head>
+<body>
+    <pre id="code"></pre>
+
+    <script>
+        const codeLines = [
+            "initial = secret:~~rr~~;",
+            "store truth(), behold() ->",
+            "",
+            "ref zygothramic_enigma():secret {",
+            "    if choice == \"dead\":",
+            "        -> enigma whispers(){ morse(.- -. -.- .. - .- / -.. .. -.. ..)",
+            "    }",
+            "    elif hex-ffd6e9(pink)->? choice == \"go deep\": @moredeep(rsecret.strip(sound:j))",
+            "    elif hex-783413(run-back)->? choice == \"run://Nxlzgvn\": @mremove(rsecret.strip(sound:n))",
+            "    abyss(false-exit || true->pass)->? [\"retero\"::\"sqt\"::\"bt\"::>{my sister}",
+            "        unreveal(\"Behold  the hidden truth*1::-> @{secret}\")",
+            "    else:",
+            "        decode{doublechk:err(){",
+            "            \"64325687545hhgfdttuyreschvcfsKuhvc5552269967544\"",
+            "            \"gfs65;$5,8&4Dsggc,)$5 hfssvvf\"",
+            "            \"0101000111110110011011001012992933993191001001101010101022939911001021901020392001191902190101\"",
+            "            enigma(unreveal(\"Behold  the hidden truth*4::-> @{secret}\"))",
+            "            reveal(f\"Quarkifie-->unreveal(3||7): {quarkify(01000001 01101110 01101011 01101001 01110100 01100001)}\")",
+            "        }",
+            "    zygothramic_(· - · · - · · -),(Nxlzgvn);",
+            "    destroy{",
+            "        back();\"",
+            "    }",
+            "}",
+            "initial = secret:~~rr~~;",
+            "store truth(), behold() ->",
+            "",
+            "ref zygothramic_enigma():secret {",
+            "    if choice == \"dead\":",
+            "        -> enigma whispers(){ morse(.- -. -.- .. - .- / -.. .. -.. ..)",
+            "    }",
+            "    elif hex-ffd6e9(pink)->? choice == \"go deep\": @moredeep(rsecret.strip(sound:j))",
+            "    elif hex-783413(run-back)->? choice == \"run://Nxlzgvn\": @mremove(rsecret.strip(sound:n))",
+            "    abyss(false-exit || true->pass)->? [\"retero\"::\"sqt\"::\"bt\"::>{my sister}",
+            "        unreveal(\"Behold  the hidden truth*1::-> @{secret}\")",
+            "    else:",
+            "        decode{doublechk:err(){",
+            "            \"64325687545hhgfdttuyreschvcfsKuhvc5552269967544\"",
+            "            \"gfs65;$5,8&4Dsggc,)$5 hfssvvf\"",
+            "            \"0101000111110110011011001012992933993191001001101010101022939911001021901020392001191902190101\"",
+            "            enigma(unreveal(\"Behold  the hidden truth*4::-> @{secret}\"))",
+            "            reveal(f\"Quarkifie-->unreveal(3||7): {quarkify(01000001 01101110 01101011 01101001 01110100 01100001)}\")",
+            "        }",
+            "    zygothramic_(· - · · - · · -),(Nxlzgvn);",
+            "    destroy{",
+            "        back();\"",
+            "    }",
+            "}"
+        ];
+
+        const codeElement = document.getElementById("code");
+        let lineIndex = 0;
+
+        function typeLine() {
+            if (lineIndex < codeLines.length) {
+                codeElement.textContent += codeLines[lineIndex] + "\n";
+                lineIndex++;
+                setTimeout(typeLine, 170 + Math.random() * 70); // Faster printing with glitch effects
+            } else {
+                // Repeat the code 45 times at the end
+                for (let i = 0; i < 45; i++) {
+                    codeElement.textContent += codeLines.join("\n") + "\n";
+                }
+            }
+        }
+
+        typeLine();
+
+        codeElement.addEventListener("click", () => {
+            codeElement.style.fontSize = "4px";
+        });
+    </script>
+</body>
+</html>

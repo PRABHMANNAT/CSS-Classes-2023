@@ -1,0 +1,54 @@
+<!-- `margin: auto` in a flex container can be particularly useful for centering flex items along the main axis. Here's an example:
+ -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flexbox with Margin Auto Example</title>
+  <style>
+    /* Flex container */
+    .flex-container {
+      display: flex;
+      justify-content: space-around; /* You can change this to other justify-content values */
+      align-items: center;
+      height: 300px;
+      border: 2px solid #333;
+      margin: 20px;
+    }
+
+    /* Flex items */
+    .flex-item {
+      width: 50px;
+      height: 50px;
+      background-color: #3498db;
+      color: #fff;
+      text-align: center;
+      line-height: 50px;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Add margin: auto to center the flex items along the main axis */
+    .auto-margin {
+      margin: auto;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Flexbox with Margin Auto Example</h2>
+
+  <div class="flex-container">
+    <div class="flex-item auto-margin">1</div>
+    <div class="flex-item auto-margin">2</div>
+    <div class="flex-item auto-margin">3</div>
+  </div>
+
+</body>
+</html>
+```
+
+ <!-- The `.flex-container` is a flex container with `justify-content: space-around` and `align-items: center`. The items will be centered along both the main and cross axes.
+- The `.auto-margin` class is applied to each flex item, and it has `margin: auto`. This automatically distributes the available space along the main axis, effectively centering the items horizontally. -->
+

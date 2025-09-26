@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Font Properties Example</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee+Spice&display=swap" rel="stylesheet">
+  <style>
+    *{
+        background-color: rgb(251, 235, 143);
+    }
+    hr{
+        border: 1px solid #ff0000
+    }
+
+    /* -------------FONT-PROPERTIES------------------------- */
+    /* Font Family Property */
+    #element1 {
+      font-family: "Arial", sans-serif; /* Generic sans-serif font family with fallback */
+    }
+
+    /* Font Style Property */
+    #element2 {
+      font-style: ITALIC; /* Italic font style */
+    }
+
+    /* Font Weight Property */
+    #element3 {
+      font-weight: 800; /* Bolder font weight */
+    }
+
+    /* Font Size and Line Height Properties */
+    #element4 {
+      font-size: 23px; /* Font size in pixels */
+      line-height: 1.5; /* Line height multiplier */
+    }
+
+
+    /* Font Variant Property */
+    #element5 {
+     font-variant: small-caps;  
+     /* Small capitals font variant */
+    }
+    }
+    
+
+    /* Importing Font from Google Fonts */
+    #element6 {
+        font-family: 'Bungee Spice', sans-serif; /* Importing font 'Open Sans' from Google Fonts with fallback to sans-serif */
+        line-height: 2;
+    }
+  </style>
+  
+</head>
+<body>
+    <h1 style="border:2px solid black; text-align: center;padding: 14px;background: goldenrod;color:whitesmoke" >
+font-properties
+    </h1>
+  <!-- Font Family -->
+  <h1>Font Family</h1>
+  <p id="element1">This is a paragraph with Arial font family.it is written as  font-family: "Arial", sans-serif; here san-serif is fall back font which is used by browser if first font is not applied in any particular condition</p>
+  
+    <BR><B>FEW WEBSAFE FONTS :</B>
+    <UL>
+    <LI>Arial (sans-serif)</LI>
+    <LI>Verdana (sans-serif)</LI>
+    <LI> Tahoma (sans-serif)</LI>
+    <LI>Trebuchet MS (sans-serif)</LI>
+    <LI> Times New Roman (serif)</LI>
+    <LI> Georgia (serif)</LI>
+    <LI>Garamond (serif)</LI>
+    <LI>Brush Script MT (cursive)</LI>
+    <LI>Courier New (monospace)</LI>
+</UL> 
+<hr>
+
+  <!-- Font Style -->
+  <h1>Font Style</h1>
+  <p id="element2">This is a paragraph with italic font style. usually we use italic/oblique/normal </p>
+  <HR>
+  <!-- Font Weight -->
+  <h1>Font Weight</h1>
+  <p id="element3" style="line-height: 2;">This is a paragraph with bold font weight. <i> Range of font-weight is (100-900) </i>
+    <br>100 is lightest and 900 is boldest 
+    value of less than 400 are lighters and from 400 its starts getting bold bolder and so on
+  </p>
+  <HR>
+  <!-- Font Size and Line Height -->
+  <h1>Font Size and Line Height</h1>
+  <p id="element4">This is a paragraph with 23px font size and 1.5 line height.</p>
+
+  <HR>
+
+     <!-- Font Variant Property  -->
+     <h1>Font Variant Property</h1>
+  <p id="element5">Font-variant	Specifies the font variant. Default value is "normal" other value which we can use is "smallcaps"In simple terms,Using smallcaps text will be converted into uppercase but here size of uppercase is less than normal uppercase so that why we call it smallcap but its work is to uppercase all the letters.</p>
+
+  <HR>
+  <!-- Importing Font from Google Fonts -->
+  <h1>Importing Font from Google Fonts</h1>
+  <p id="element6">This is a paragraph with 'font-family: 'Bungee Spice' font from Google Fonts. TO import any font like popins, baloo bhai font etc from google 
+   <ul>
+    <li> first go to google website </li>
+    <li>then select any one or multiple font u want</li>
+    <li>select font medium - size and thickness</li>
+    <li>select medium/size/thickness of font 
+        then click on "⊕" plus</li>
+    <li>then either copy link and paste inside head tag or either use @import and paste it inside &ltstyle&gt tag </li>
+   </ul>
+ 
+ </p>
+<br><br>
+
+ <hr>
+ <p> <ol style="1">
+    <li>font-style	Specifies the font style. (italic/oblique/normal)</li>
+    <br>
+ <li>  font-weight	Specifies the font thicknes. (normal/bold/bolder/light/lighter range:100-900) </li>
+ <br>
+ <li>font-size/line-height	Specifies the font size and the line-height. </li>
+ <br>
+ <li> font-family	Specifies the font family. Default value depends on the browser	</li>
+ <br>
+ 
+ <li> font-variant	Specifies the font variant. Default value is "normal" other value which we can use is "smallcaps" Its work is to uppercase all the letters	</li>
+ <br>
+</ol>	
+   
+    </p>
+    <HR>
+
+   
+    
+    
+ </body>
+</html>

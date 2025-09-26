@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        color: #555;
+        font-size: 1.1em;
+        font-family: Helvetica, Arial, sans-serif;
+      }
+
+      .container {
+        margin: 10px auto;
+        width: 80%;
+      }
+
+      .element {
+        width: 400px;
+        height: 200px;
+        margin: auto;
+        padding: 40px;
+        margin-bottom: 30px;
+        color: white;
+        border: 30px solid rgba(224, 30, 108, 0.3);
+        background-image: url("http://assets.css-tricks.ir/images/scene.jpg");
+        background-repeat: no-repeat;
+        background-origin: padding-box;
+      }
+
+      .element2 {
+        background-image: url("http://assets.css-tricks.ir/images/pattern.jpg"),
+          url("http://assets.css-tricks.ir/images/scene.jpg");
+
+        background-origin: content-box, border-box;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="element"></div>
+      <div class="element element2"></div>
+    </div>
+  </body>
+</html>

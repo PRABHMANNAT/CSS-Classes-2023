@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .deepskyblue {background-color: deepskyblue;}
+.blue {background-color: blue;}
+.orange {background-color: orange;}
+.red {background-color: red;}
+.purple {background-color: purple;}
+.green {background-color: green;}
+.magenta {background-color: magenta;}
+
+.box {width: 140px; height: 140px; box-sizing: border-box; display:inline-block; text-align: center; color: white; margin: 10px; padding-top: 20px;}
+
+.border-leaf {
+  -moz-border-radius: 0px 100px 0px 100px;
+  -webkit-border-radius: 0px 100px 0px 100px;
+  border-radius: 0px 100px 0px 100px;
+} 
+.border-halfOval {
+  width: 300px;
+  -moz-border-radius: 0px 0px 140px 140px;  /* 140px matches box height */
+  -webkit-border-radius: 0px 0px 140px 140px;
+  border-radius: 0px 0px 140px 140px;
+  } 
+.border-oval { /* if object is square you will get a circle not an oval */
+  width: 300px;
+  -moz-border-radius: 50%; 
+  border-radius: 50%;
+} 
+.border-twist {
+  width: 300px;
+  -moz-border-radius: 0px 100%  
+  -webkit-border-radius: 0px 100%;
+  border-radius: 0px 100%;
+} 
+.border-twist-two {
+  width: 300px;
+  -moz-border-radius: 0px 50%  
+  -webkit-border-radius: 0px 50%;
+  border-radius: 0px 50%;
+} 
+.border-circle { /* object must be square for 50% to create a circle, otherwise you get an oval */
+  -moz-border-radius: 50%;
+  -webkit-border-radius: 50%;
+  border-radius: 50%;
+} 
+.border-tab { /* object must be square for 50% to create a circle, otherwise you get an oval */
+  -moz-border-radius:  0 0 50% 50%;
+  -webkit-border-radius:  0 0 50% 50%;
+  border-radius: 0 0 50% 50%;
+} 
+.border-three { /* object must be square for 50% to create a circle, otherwise you get an oval */
+  -moz-border-radius:  0 50% 50% 50%;
+  -webkit-border-radius:  0 50% 50% 50%;
+  border-radius: 0 50% 50% 50%;
+} 
+    </style>
+</head>
+<body>
+    <p>Shapes just using border-radius</p>
+<div class="deepskyblue box border-leaf">Leaf</div>
+<div class="blue box border-halfOval">Half Oval</div>
+<div class="orange box border-oval">Oval</div>
+<div class="green box border-twist">Twist</div>
+<div class="purple box border-twist-two">Twist Two</div>
+<div class="magenta box border-circle">Circle</div>
+<div class="deepskyblue box border-tab">Tab</div>
+<div class="blue box border-three">Three Sided</div>
+
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>body {
+        display: flex;
+      }
+      
+      .shape-outside {
+        padding-right: 10px;
+        width: 50%;
+      }
+      
+      .shape-outside__circle {
+        height: 150px;
+        width: 150px;
+        border-radius: 50%;
+        background-color: #7db9e8;
+        margin: 25px 25px 5px 0;
+        float: left;
+        shape-outside: circle();
+      }
+      
+      .shape {
+        padding-left: 10px;
+        width: 50%; 
+      }
+      
+      .shape__circle {
+        height: 150px;
+        width: 150px;
+        border-radius: 50%;
+        background-color: #7db9e8;
+        margin: 25px 25px 5px 0;
+        float: left;
+      }</style>
+</head>
+<body>
+    <section class="shape-outside">
+        <div class="shape-outside__circle">
+        </div>
+        <h2>Circle with text outside using shape property</h2>
+        <p>
+        CSS Shapes allow us to define geometric shapes that text can flow around. These shapes can be circles, ellipses, simple or complex polygons, and even images and gradients. A few practical design applications of Shapes might be displaying circular text around a circular avatar, displaying text over the simple part of a full-width background image, and displaying text flowing around drop caps in an article.
+        </p>
+      </section>
+      
+      <section class="shape">
+        <div class="shape__circle">
+        </div>
+        <h2>Circle with text outside without shape property</h2>
+        <p>
+        CSS Shapes allow us to define geometric shapes that text can flow around. These shapes can be circles, ellipses, simple or complex polygons, and even images and gradients. A few practical design applications of Shapes might be displaying circular text around a circular avatar, displaying text over the simple part of a full-width background image, and displaying text flowing around drop caps in an article.
+        </p>
+      </section>
+</body>
+</html>

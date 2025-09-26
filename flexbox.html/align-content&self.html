@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>.box {
+        background-color: #eee;
+      }
+      
+      .row {
+        height: 200px;
+      }
+      
+      .stretch {
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: flex-start;
+        align-items: stretch;
+        align-content: stretch;
+      }
+      
+      .flex-start {
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: flex-start;
+        align-items: flex-start;
+        align-content: flex-start;
+      }
+      
+      .flex-end {
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: flex-start;
+        align-items: flex-start;
+        align-content: flex-end;
+      }
+      
+      .center {
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: flex-start;
+        align-items: flex-start;
+        align-content: center;
+      }
+      
+      .space-between {
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: flex-start;
+        align-items: flex-start;
+        align-content: space-between;
+      }
+      
+      .space-around {
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: flex-start;
+        align-items: flex-start;
+        align-content: space-around;
+      }
+      
+      .item {
+        width: 120px;
+        padding: 12px 0;
+        background-color: #d1dde3;
+        text-align: center;
+      }//.item
+      
+      .container {
+        margin-bottom: 48px;
+        
+        p {
+          font-size: 24px;
+          font-weight: bold;
+        }
+      }//.container</style>
+</head>
+<body>
+    <hr>
+    <div class="container">
+        <p>stretch</p>
+        <div class="box row stretch">
+          <div class="item">item1</div>
+          <div class="item">item2</div>
+          <div class="item">item3</div>
+          <div class="item">item4</div>
+          <div class="item">item5</div>
+          <div class="item">item4</div>
+          <div class="item">item5</div>
+        </div>
+      </div>
+      <div class="container">
+        <p>flex-start</p>
+        <div class="box row flex-start">
+          <div class="item">item1</div>
+          <div class="item">item2</div>
+          <div class="item">item3</div>
+          <div class="item">item4</div>
+          <div class="item">item5</div>
+        </div>
+      </div>
+      <div class="container">
+        <p>flex-end</p>
+        <div class="box row flex-end">
+          <div class="item">item1</div>
+          <div class="item">item2</div>
+          <div class="item">item3</div>
+          <div class="item">item4</div>
+          <div class="item">item5</div>
+        </div>
+      </div>
+      <div class="container">
+        <p>center</p>
+        <div class="box row center">
+          <div class="item">item1</div>
+          <div class="item">item2</div>
+          <div class="item">item3</div>
+          <div class="item">item4</div>
+          <div class="item">item5</div>
+        </div>
+      </div>
+      <div class="container">
+        <p>space-between</p>
+        <div class="box row space-between">
+          <div class="item">item1</div>
+          <div class="item">item2</div>
+          <div class="item">item3</div>
+          <div class="item">item4</div>
+          <div class="item">item5</div>
+        </div>
+      </div>
+      <div class="container">
+        <p>space-around</p>
+        <div class="box row space-around">
+          <div class="item">item1</div>
+          <div class="item">item2</div>
+          <div class="item">item3</div>
+          <div class="item">item4</div>
+          <div class="item">item5</div>
+        </div>
+      </div>
+    <p><ul><li style="background-color: rgb(25, 24, 24);color: aliceblue;padding: 13px;border: 2px solid black;border-radius: 23px;">
+        The align-content property in CSS Flexbox is used to align the flex container's lines within the flex container when there is extra space in the cross axis</li>
+        <br><b>
+    <li>`align-content: flex-start` aligns lines to the start of the cross axis.</li>
+    <li>`align-content: flex-end` aligns lines to the end of the cross axis.</li>
+   
+    <li>align-content: center` centers lines along the cross axis.</li>
+    <li>align-content: space-between` evenly distributes lines along the cross axis with space between them.</li>
+    <li>align-content: space-around` evenly distributes lines along the cross axis with space around them.</li>
+    <li>align-content: stretch` stretches lines to fill the container along the cross axis.</li>
+
+</b>
+
+</ul></p>
+</body>
+</html>
+
+
+
+
+

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        html {
+  font-family: 'Lato';
+  text-align: justify;
+  font-size: 1.25em;
+  margin: 20px;
+}
+
+.more {
+  color: black;
+  text-align: right;
+}
+
+a {
+  text-decoration: none;
+  color: cornflowerblue;
+}
+
+.circle {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: orange;
+  margin: 120px 20px;
+  animation: 4s linear 0s infinite alternate left_right;
+}
+
+@keyframes left_right {
+  from {
+    margin-left: 20px;
+    background: orange;
+  }
+  to {
+    margin-left: calc(100% - 160px);
+    background: red;
+  }
+}
+    </style>
+    <style>
+        .fill {
+  width: 100px;
+  height: 100px;
+  background: red;
+  position: relative;
+  animation: mymove 3s;
+  animation-fill-mode: forwards;
+}
+
+@keyframes mymove {
+  from {top: 0px;}
+  to {top: 200px; background-color: blue;}
+}
+
+
+body {padding:4em; background:#fcfcfc;}
+
+.wrap {width:200px; margin:auto;  z-index:1;}
+
+.msg {
+  color: whitesmoke;
+  text-align:center;
+  font-family: 'Bree Serif', Courier, monospaced;
+  font-size:3.5em;
+  width:200px;
+  position:absolute;
+  margin:55px 0 0 2px;
+  pointer-events: none; 
+}
+
+.sticker {
+  width:200px;
+  height:200px;
+  position:absolute;
+  background: url(https://s3-us-west-2.amazonaws.com/s.cdpn.io/13034/sticker.png) top center no-repeat; 
+  animation: spin 10s linear infinite;
+  /*Set our animation play state to paused initially */
+  animation-play-state: paused; 
+}
+
+.sticker:hover {
+  /* Toggle our animation play state to running when we are hovering over our sticker */
+  animation-play-state: running;
+}
+
+
+@keyframes spin {
+  100% {transform: rotate(1turn); }
+}
+    </style>
+</head>
+<body>
+    <div class="circle"></div>
+
+<p class="more">about the CSS <code>animation</code> Property.</p>
+
+<h1>animation-fill-mode: forwards</h1>
+
+<p>Let the div element retain the style values from the last keyframe when the animation ends:The animation-fill-mode property specifies a style for the element when the animation is not playing (before it starts, after it ends, or both).
+
+    CSS animations do not affect the element before the first keyframe is played or after the last keyframe is played. The animation-fill-mode property can override this behavior.</p>
+
+<div class="fill"></div>
+<br><br><br><br><br><br>
+<br><br><br><br><br><br>
+<br><br><br><br><br><br>
+<hr>
+he animation-play-state property specifies whether the animation is running or paused.
+
+Note: Use this property in a JavaScript to pause an animation in the middle of a cycle.
+
+<link href='https://fonts.googleapis.com/css?family=Bree+Serif' rel='stylesheet' type='text/css'>
+
+<div class="wrap">
+  <div class="sticker"></div>
+  <div class="msg">new!</div>
+</div>
+</body>
+</html>

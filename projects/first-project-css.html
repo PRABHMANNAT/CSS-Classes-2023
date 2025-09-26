@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=\, initial-scale=1.0" />
+    <title>Css Card Animation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200&family=Sevillana&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        background-color: rgb(232, 228, 228);
+        display: flex;
+      }
+      .card {
+        background-color: white;
+        width: 260px;
+        height: 450px;
+        border-radius: 7px;
+        margin: 50px;
+      }
+      .image {
+        padding: 10px;
+      }
+      .image img {
+        border-radius: 7px;
+      }
+      .content {
+        font-size: 13px;
+        color: darkblue;
+        padding: 13px;
+      }
+      .capsule {
+        padding: 0 34px 0 14px;
+      }
+      .capsule span {
+        border: 1px solid gray;
+        padding: 2px 6px;
+        border-radius: 12px;
+        font-size: 12px;
+      }
+      h1 {
+        font-family: "Poppins", sans-serif;
+      }
+      p {
+        font-family: "Sevillana", cursive;
+      }
+      .button {
+        text-align: center;
+      }
+      .button button {
+        padding: 4px 7px;
+        font-size: 12px;
+        border-radius: 45px;
+        color: rgb(14, 150, 234);
+        background-color: rgba(216, 236, 256, 1);
+        margin-top: 3px;
+        font-weight: 500;
+        cursor: pointer;
+      }
+      .button button:hover {
+        color: whitesmoke;
+        background-color: rgb(49, 97, 45);
+      }
+
+      /* div{
+        display: flex;
+      } */
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="image">
+        <img
+          src="https://images.pexels.com/photos/270756/pexels-photo-270756.jpeg?cs=srgb&dl=pexels-pixabay-270756.jpg&fm=jpg"
+          width="240"
+        />
+      </div>
+
+      <div class="capsule">
+        <span>nature</span>
+        <span>lake</span>
+      </div>
+      <div class="content">
+        <h1>Prabh</h1>
+        <br />
+
+        <p>
+          Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur
+          provident aliquid saepe nemo facere! Aliquam vel culpa tempore, quos
+          laudantium facere nam aut? Lorem, ipsum dolor sit amet consectetur
+          adipisicing elit.
+        </p>
+      </div>
+      <div class="button">
+        <button>
+          <details>
+            <summary>Read More</summary>
+            <p>I am a frontend developer and designer</p>
+          </details>
+        </button>
+      </div>
+    </div>
+    <div class="card">
+      <div class="image">
+        <img
+          src="https://images.pexels.com/photos/270756/pexels-photo-270756.jpeg?cs=srgb&dl=pexels-pixabay-270756.jpg&fm=jpg"
+          width="240"
+        />
+      </div>
+
+      <div class="capsule">
+        <span>nature</span>
+        <span>lake</span>
+      </div>
+      <div class="content">
+        <h1>Prabh</h1>
+        <br />
+
+        <p>
+          Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur
+          provident aliquid saepe nemo facere! Aliquam vel culpa tempore, quos
+          laudantium facere nam aut? Lorem, ipsum dolor sit amet consectetur
+          adipisicing elit.
+        </p>
+      </div>
+      <div class="button">
+        <button>
+          <details>
+            <summary>Read More</summary>
+            <p>I am a frontend developer and designer</p>
+          </details>
+        </button>
+      </div>
+    </div>
+  </body>
+</html>

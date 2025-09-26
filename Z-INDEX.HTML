@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .box {
+        width: 150px;
+        height: 150px;
+        border: 1px solid black;
+        position: fixed;
+        padding-left: 5px;
+      }
+
+      .first {
+        top: 40%;
+        left: 40%;
+        background-color: RED;
+        opacity: 0.7;
+        z-index: 3;
+      }
+
+      .second {
+        top: 34%;
+        left: 42%;
+        background-color: rgb(218, 96, 96);
+        opacity: 0.7;
+        z-index: 2;
+      }
+
+      .third {
+        top: 28%;
+        left: 44%;
+        background-color: rgb(173, 76, 76);
+
+        z-index: 1;
+      }
+
+      .fourth {
+        top: 22%;
+        left: 46%;
+        background-color: rgb(132, 38, 38);
+      }
+
+      .fifth {
+        top: 16%;
+        left: 48%;
+        background-color: rgb(114, 27, 27);
+
+        z-index: -1;
+      }
+    </style>
+  </head>
+  <body>
+    <div>
+      <div class="box first">z-index: 3</div>
+      <div class="box second">z-index: 2</div>
+      <div class="box third">z-index: 1</div>
+      <div class="box fourth">no z-index</div>
+      <div class="box fifth">z-index: -1</div>
+    </div>
+  </body>
+</html>

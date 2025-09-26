@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Word Break vs Word Wrap</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: aliceblue;
+        }
+
+        .container {
+            margin: 20px;
+        }
+
+        .box {
+            border: 2px solid #3498db;
+            padding: 10px;
+            margin: 10px;
+            width: 200px;
+            height: 100px;
+            overflow: hidden;
+        }
+
+        .word-break {
+            word-break: break-all;
+        }
+
+        .word-wrap {
+            word-wrap: break-word;
+        }
+    </style>
+</head>
+<body>
+    <h2 style="border: 2px solid black ; background-color: #3498db;color: aliceblue;font-style: italic;">Difference between word-break & word-wrap</h2>
+   
+   
+   <h3> Word-break: break-all;</h3>
+   <p> very long text that should be broken into next lines by using the "break-all"</p>
+    <div class="container">
+        <div class="box word-break">
+  
+            <p>
+                prabhmannat abcdefghijklmnopqrstuvwxyz ankita ankita-didi       </div>
+                
+                <h3> Word-wrap: break-word;</h3>
+                <p>Start the longer word from newer line</p>
+                <div class="box word-wrap">
+            <p>
+                prabhmannat abcdefghijklmnopqrstuvwxy ankita iiiiiiiiiiiiiiiii iiiiiiiii </p>     </div>
+            
+        </div>
+    </div>
+</body>
+</html>

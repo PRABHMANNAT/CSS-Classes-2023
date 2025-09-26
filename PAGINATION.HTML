@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      .pagination {
+        display: inline-block;
+      }
+      .pagination a {
+        text-decoration: none;
+        color: #000;
+        float: left;
+        padding: 8px 16px;
+      }
+      .pagination1 a.active {
+        background-color: #4caf50;
+        color: #fff;
+      }
+      .pagination1 a:hover:not(.active) {
+        background-color: #ddd;
+      }
+      .pagination2 a.active {
+        background-color: #4caf50;
+        color: #fff;
+        border-radius: 5px;
+      }
+      .pagination2 a:hover:not(.active) {
+        background-color: #ddd;
+        border-radius: 5px;
+      }
+      .pagination3 a {
+        transition: background-color 0.3s;
+      }
+      .pagination4 a:not(.active) {
+        border: 1px solid #ddd;
+      }
+      .pagination4 a.active {
+        border: 1px solid #4caf50;
+      }
+      .pagination5 a:first-child {
+        border-top-left-radius: 5px;
+        border-bottom-left-radius: 5px;
+      }
+      .pagination5 a:last-child {
+        border-top-right-radius: 5px;
+        border-bottom-right-radius: 5px;
+      }
+      .pagination6 a {
+        margin: 0 4px;
+      }
+      .pagination7 a {
+        font-size: 22px;
+      }
+      .center {
+        text-align: center;
+      }
+      ul.breadcrumb {
+        list-style-type: none;
+        background-color: #eee;
+        padding: 8px 16px;
+      }
+      ul.breadcrumb li {
+        display: inline-block;
+      }
+      ul.breadcrumb li + li:before {
+        padding: 8px;
+        color: #000;
+        content: "/\00A0";
+      }
+      ul.breadcrumb li a {
+        color: green;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Simple Pagination</h2>
+
+    <div class="pagination">
+      <a href="#">&laquo;</a>
+      <a href="#">1</a>
+      <a href="#">2</a>
+      <a href="#">3</a>
+      <a href="#">4</a>
+      <a href="#">5</a>
+      <a href="#">6</a>
+      <a href="#">&raquo;</a>
+    </div>
+    <br />
+    <hr />
+    <br />
+
+    <h2>Active and Hoverable Pagination</h2>
+    <p>Move the mouse over the numbers.</p>
+
+    <div class="pagination pagination1">
+      <a href="#">&laquo;</a>
+      <a href="#">1</a>
+      <a href="#" class="active">2</a>
+      <a href="#">3</a>
+      <a href="#">4</a>
+      <a href="#">5</a>
+      <a href="#">6</a>
+      <a href="#">&raquo;</a>
+    </div>
+    <br />
+    <hr />
+    <br />
+
+    <h2>Rounded Active and Hover Buttons</h2>
+
+    <div class="pagination pagination2">
+      <a href="#">&laquo;</a>
+      <a href="#">1</a>
+      <a href="#" class="active">2</a>
+      <a href="#">3</a>
+      <a href="#">4</a>
+      <a href="#">5</a>
+      <a href="#">6</a>
+      <a href="#">&raquo;</a>
+    </div>
+
+    <h2>Transition Effect on Hover</h2>
+    <p>Move the mouse over the numbers.</p>
+
+    <div class="pagination pagination1 pagination3">
+      <a href="#">&laquo;</a>
+      <a href="#">1</a>
+      <a href="#" class="active">2</a>
+      <a href="#">3</a>
+      <a href="#">4</a>
+      <a href="#">5</a>
+      <a href="#">6</a>
+      <a href="#">&raquo;</a>
+    </div>
+    <br />
+    <hr />
+    <br />
+
+    <h2>Pagination with Borders</h2>
+
+    <div class="pagination pagination1 pagination3 pagination4">
+      <a href="#">&laquo;</a>
+      <a href="#">1</a>
+      <a href="#" class="active">2</a>
+      <a href="#">3</a>
+      <a href="#">4</a>
+      <a href="#">5</a>
+      <a href="#">6</a>
+      <a href="#">&raquo;</a>
+    </div>
+
+    <h2>Pagination with Rounded Borders</h2>
+
+    <div class="pagination pagination1 pagination3 pagination4 pagination5">
+      <a href="#">&laquo;</a>
+      <a href="#">1</a>
+      <a href="#" class="active">2</a>
+      <a href="#">3</a>
+      <a href="#">4</a>
+      <a href="#">5</a>
+      <a href="#">6</a>
+      <a href="#">&raquo;</a>
+    </div>
+
+    <h2>Pagination with Margins</h2>
+
+    <div class="pagination pagination1 pagination3 pagination4 pagination6">
+      <a href="#">&laquo;</a>
+      <a href="#">1</a>
+      <a href="#" class="active">2</a>
+      <a href="#">3</a>
+      <a href="#">4</a>
+      <a href="#">5</a>
+      <a href="#">6</a>
+      <a href="#">&raquo;</a>
+    </div>
+    <br />
+    <hr />
+    <br />
+
+    <h2>Pagination Size</h2>
+    <p>
+      Change the font-size property to make the pagination smaller or bigger.
+    </p>
+
+    <div class="pagination pagination1 pagination3 pagination4 pagination7">
+      <a href="#">&laquo;</a>
+      <a href="#">1</a>
+      <a href="#" class="active">2</a>
+      <a href="#">3</a>
+      <a href="#">4</a>
+      <a href="#">5</a>
+      <a href="#">6</a>
+      <a href="#">&raquo;</a>
+    </div>
+    <br />
+    <hr />
+    <br />
+
+    <h2>Centered Pagination</h2>
+
+    <div class="center">
+      <div class="pagination pagination1 pagination3 pagination4 pagination6">
+        <a href="#">&laquo;</a>
+        <a href="#">1</a>
+        <a href="#" class="active">2</a>
+        <a href="#">3</a>
+        <a href="#">4</a>
+        <a href="#">5</a>
+        <a href="#">6</a>
+        <a href="#">&raquo;</a>
+      </div>
+    </div>
+    <br />
+    <hr />
+    <br />
+
+    <p>Next/Previous buttons:</p>
+    <div class="pagination pagination1 pagination3 pagination4">
+      <a href="#">❮</a>
+      <a href="#">❯</a>
+    </div>
+
+    <p>Navigation pagination:</p>
+    <div class="pagination pagination1 pagination3 pagination4">
+      <a href="#" class="active">Home</a>
+      <a href="#">Link 1</a>
+      <a href="#">Link 2</a>
+      <a href="#">Link 3</a>
+    </div>
+
+    <h2>Breadcrumb Pagination</h2>
+    <ul class="breadcrumb">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Pictures</a></li>
+      <li><a href="#">WINTER</a></li>
+      <li>CHANDIGARH</li>
+    </ul>
+  </body>
+</html>

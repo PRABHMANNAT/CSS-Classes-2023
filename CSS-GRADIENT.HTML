@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <STYLE>@import url(https://fonts.googleapis.com/css?family=Oswald);
+        @import url(https://fonts.googleapis.com/css?family=Raleway:400,100,200,500,300,600,700,800,900);
+        
+        .item:before, .item:after {content: "\0020"; display: block; height: 0; visibility: hidden;}
+        .item:after { clear: both; }
+        .item { zoom: 1; }
+        body{
+          background: #222222;
+        }
+        .wrapper{
+          width: 980px;
+          margin: 0 auto;
+        }
+        h1{
+          font-family: Oswald;
+          color: white;
+        }
+        h1 span{
+          font-size: 18px;
+          font-weight: normal
+        }
+        h2{
+          color: white;
+          font-size: 16px;
+        }
+        p{ color: white; }
+        .item style{
+          min-width: 500px;
+          padding: 10px;
+          border: 2px solid black;
+        
+          display: block;
+          float: left;
+        
+          background: white;
+        
+          white-space: pre;
+          color: white;
+          font-family: monospace;
+          font-size: 11px;
+          line-height: 20px;
+          letter-spacing: 0px;
+          color: black;
+        }
+        .item{
+          border: 2px solid white;
+          padding: 20px;
+          margin-bottom: 20px;
+        }
+        .example{
+          border: 2px solid black;
+          width: 200px;
+          height: 200px;
+          float: left;
+          margin-right: 30px;
+        }</STYLE>
+</head>
+<body>
+    <div class="wrapper">
+        <br>
+        <h1>Gradients in CSS3 - New Syntax - <span>(CSS is editable ;)</span></h1>
+        <div class="item">
+          <div class="example example1"></div>
+          <h2>Simplest gradient</h2>
+          <style contenteditable > .example1{
+            background: linear-gradient(red, green);
+          }</style>
+        </div>
+        <div class="item">
+          <div class="example example2"></div>
+          <h2>Change direction</h2>
+          <style contenteditable >.example2{
+            background: linear-gradient(to right, red, green);
+          }</style>
+        </div>
+        <div class="item">
+          <div class="example example3"></div>
+          <h2>Change direction diagonally</h2>
+          <style contenteditable >.example3{
+            background: linear-gradient(to right top, red, green);
+          }</style>
+        </div>
+        <div class="item">
+          <div class="example example4"></div>
+          <h2>Change direction using degrees</h2>
+          <style contenteditable >.example4{
+            background: linear-gradient(120deg, red, green);
+          }</style>
+        </div>
+        <div class="item">
+          <div class="example example5"></div>
+          <h2>Multiple colors (spread equally)</h2>
+          <style contenteditable >.example5{
+            background: linear-gradient(red, green, blue, yellow);
+          }</style>
+        </div>
+        <div class="item">
+          <div class="example example6"></div>
+          <h2>Color stops with %</h2>
+          <style contenteditable >.example6{
+            background: linear-gradient(red, green 10%, blue 20%, yellow 40%);
+            height: 200px;
+          }</style>
+        </div>
+        <div class="item">
+          <div class="example example7"></div>
+          <h2>Color stops with px</h2>
+          <style contenteditable >.example7{
+            background: linear-gradient(red, green 50px, blue 120px, yellow 175px);
+            height: 200px;
+          }</style>
+        </div>
+        <div class="item">
+          <div class="example example8"></div>
+          <h2>Transparency and multiple backgrounds</h2>
+          <style contenteditable >.example8{
+            background: linear-gradient(red, rgba(255,0,0,0)),
+              url(http://lorempixel.com/output/city-q-c-200-200-7.jpg);
+          }</style>
+        </div>
+        <div class="item">
+          <div class="example example9"></div>
+          <h2>Normal case (ellipsed, farthest corner)</h2>
+          <style contenteditable >.example9{
+            background: radial-gradient(orange,gray);
+            width: 50px;
+          }</style>
+        </div>
+        <div class="item">
+          <div class="example example10"></div>
+          <h2>Circled (farthest corner)</h2>
+          <style contenteditable >.example10{
+            background: radial-gradient(circle, orange,gray);
+            width: 50px;
+          }</style>
+        </div>
+        <div class="item">
+          <div class="example example11"></div>
+          <h2>Other options (farthest-corner, farthest-side, closest-corner, closest-side)</h2>
+          <style contenteditable >.example11{
+            background: radial-gradient(closest-side circle, orange,gray);
+            width: 50px;
+          }</style>
+        </div>
+        <div class="item">
+          <div class="example example12"></div>
+          <h2>Also with unit values</h2>
+          <style contenteditable >.example12{
+            background: radial-gradient(40px circle, orange,gray);
+          }</style>
+        </div>
+        <div class="item">
+          <div class="example example13"></div>
+          <h2>Change the center</h2>
+          <style contenteditable >.example13{
+            background: radial-gradient(circle at top right, orange,gray);
+          }</style>
+        </div>
+        <div class="item">
+          <div class="example example14"></div>
+          <h2>Change the center with units</h2>
+          <style contenteditable >.example14{
+            background: radial-gradient(circle at 0 200px, orange,gray);
+          }</style>
+        </div>
+        <div class="item">
+          <div class="example example15"></div>
+          <h2>Color stops</h2>
+          <style contenteditable >.example15{
+            background: radial-gradient(circle, orange 10px,green 40px, blue 60px);
+          }</style>
+        </div>
+        <div class="item">
+          <div class="example example16"></div>
+          <h2>Repetition (Linear or radial)</h2>
+          <style contenteditable >.example16{
+            background: radial-gradient(circle, orange 0%,green 40%, blue 100%);
+            background-size: 30px 30px;
+            background-repeat: repeat;
+          }</style>
+        </div>
+        </div>
+</body>
+</html>

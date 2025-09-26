@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Align Items Example</title>
+  <style>
+    body{
+        background-color: #97ffa8;
+    }
+    /* Flex container */
+    .flex-container {
+      display: flex;
+      border: 2px solid #333;
+      padding: 10px;
+      height: 200px;
+      margin-bottom: 20px;
+    }
+
+    /* Flex items */
+    .flex-item {
+      width: 50px;
+      height: 50px;
+      margin: 5px;
+      background-color: #1b7029;
+      color: #fff;
+      text-align: center;
+      line-height: 50px;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Different align-items values */
+    .flex-start {
+      align-items: flex-start;
+      /* align-items: flex-end; */
+      /* align-items: center; */
+      /* align-items: baseline; */
+      /* align-items: stretch; */
+    }
+
+    .flex-end {
+      align-items: flex-end;
+      /* justify-content: center;
+      flex-direction: column; */
+    }
+
+    .center {
+      align-items: center;
+    }
+
+    .baseline {
+      align-items: baseline;
+    }
+
+    .stretch {
+      align-items: stretch;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Align Items Example</h2>
+
+  <div class="flex-container flex-start">
+    <div class="flex-item">1</div>
+    <div class="flex-item">2</div>
+    <div class="flex-item">3</div>
+  </div>
+
+  <div class="flex-container flex-end">
+    <div class="flex-item">4</div>
+    <div class="flex-item">5</div>
+    <div class="flex-item">6</div>
+  </div>
+
+  <div class="flex-container center">
+    <div class="flex-item">7</div>
+    <div class="flex-item">8</div>
+    <div class="flex-item">9</div>
+  </div>
+
+  <div class="flex-container baseline">
+    <div class="flex-item" style="font-size: 10px;">10</div>
+    <div class="flex-item" style="font-size: 24px;">11</div>
+    <div class="flex-item" style="font-size: 38px;">12</div>
+    <!-- text ke niche ki baseline -->
+  </div>
+
+  <div class="flex-container stretch">
+    <div class="flex-item">13</div>
+    <div class="flex-item">14</div>
+    <div class="flex-item">15</div>
+  </div>
+<div>
+    <p>
+        The `align-items` property in CSS Flexbox is used to align the flex items along the cross axis of the flex container.
+        <ul>
+            <li>`align-items: flex-start` aligns items to the start of the cross axis.</li>
+            <li>`align-items: flex-end` aligns items to the end of the cross axis.</li>
+            <li>align-items: center` centers items along the cross axis.</li>
+            <li>`align-items: baseline` aligns items such that their baselines align.</li>
+            <li>`align-items: stretch` stretches items to fill the container along the cross axis.</li>
+            
+        </ul>
+    </p>
+</div>
+</body>
+</html>

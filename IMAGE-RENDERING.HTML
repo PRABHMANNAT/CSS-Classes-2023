@@ -1,0 +1,61 @@
+<!-- auto	Let the browser choose the scaling algorithm. This is default	
+smooth	Use an algorithm that smooth out the colors in the image	
+high-quality	Same as smooth, but with a preference for higher-quality scaling	
+crisp-edges	Use an algorithm that will preserve the contrast and edges in the image	
+pixelated	If the image is scaled up, the nearest-neighbor algorithm is used, so the image will appear as being composed of large pixels. If the image is scaled down, it will be the same as auto
+
+image-rendering: auto|smooth|high-quality|crisp-edges|pixelated|initial|inherit; -->
+<!-- The image-rendering property specifies the type of algorithm to be used for image scaling.
+
+Note: This property has no effect on images that are not scaled. -->
+<!DOCTYPE html>
+<html>
+<head>
+<style> 
+.image {
+  height: 100px;
+  width: 100px;  
+  image-rendering: auto;
+}
+
+.crisp-edges {
+  image-rendering: -webkit-optimize-contrast; /* Chrome, Edge, Opera, and Safari */
+  image-rendering: crisp-edges;
+}
+
+.pixelated {
+  image-rendering: pixelated;
+}
+
+.smooth {
+  image-rendering: smooth;
+}
+
+.high-quality {
+  image-rendering: high-quality;
+}
+</style>
+</head>
+<body>
+
+<h1>The image-rendering Property</h1>
+
+<p>image-rendering: auto;</p>
+<img class="image" src="smiley.gif" " width="32" height="32">
+
+<p>image-rendering: crisp-edges;</p>
+<img class="image crisp-edges" src="smiley.gif"  width="32" height="32">
+
+<p>image-rendering: pixelated;</p>
+<img class="image pixelated" src="smiley.gif"  width="32" height="32">
+
+<p>image-rendering: smooth;</p>
+<img class="image smooth" src="smiley.gif"  width="32" height="32">
+
+<p>image-rendering: high-quality;</p>
+<img class="image high-quality" src="smiley.gif" width="32" height="32">
+
+<p>Original image: <img src="smiley.gif"  width="32" height="32"></p>
+
+</body>
+</html>

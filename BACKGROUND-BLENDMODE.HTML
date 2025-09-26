@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <STYLE>body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        font-family: "Lucida Sans Unicode", "Lucida Grande", sans-serif;
+        font-size: 14px;
+      }
+      body .background {
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        width: 450px;
+        height: 465px;
+      }
+      body .background div {
+        position: relative;
+        background-image: linear-gradient(to right, #ef4578 0%, #ffb545 100%), url("https://cdn.sanity.io/images/0ugmrqfk/production/4d0a819af538784bfb97a03000170a4b03d2c01b-5760x3840.jpg");
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        width: 100px;
+        height: 100px;
+        border-radius: 5px;
+        box-shadow: 0 5px 15px 0 rgba(0, 0, 0, 0.25);
+        margin-bottom: 30px;
+      }
+      body .background div:after {
+        content: attr(class);
+        position: absolute;
+        bottom: -25px;
+        left: 0;
+        right: 0;
+        margin: auto;
+        text-align: center;
+      }
+      body .background .color {
+        background-blend-mode: color;
+      }
+      body .background .color-burn {
+        background-blend-mode: color-burn;
+      }
+      body .background .color-dodge {
+        background-blend-mode: color-dodge;
+      }
+      body .background .darken {
+        background-blend-mode: darken;
+      }
+      body .background .difference {
+        background-blend-mode: darken;
+      }
+      body .background .exclusion {
+        background-blend-mode: exclusion;
+      }
+      body .background .hard-light {
+        background-blend-mode: hard-light;
+      }
+      body .background .hue {
+        background-blend-mode: hue;
+      }
+      body .background .lighten {
+        background-blend-mode: lighten;
+      }
+      body .background .luminosity {
+        background-blend-mode: luminosity;
+      }
+      body .background .multiply {
+        background-blend-mode: multiply;
+      }
+      body .background .normal {
+        background-blend-mode: normal;
+      }
+      body .background .overlay {
+        background-blend-mode: overlay;
+      }
+      body .background .saturation {
+        background-blend-mode: saturation;
+      }
+      body .background .screen {
+        background-blend-mode: screen;
+      }
+      body .background .soft-light {
+        background-blend-mode: soft-light;
+      }</STYLE>
+</head>
+<body>
+    <div class="background">
+        <div class="color"></div>
+        <div class="color-burn"></div>
+        <div class="color-dodge"></div>
+        <div class="darken"></div>
+        <div class="difference"></div>
+        <div class="exclusion"></div>
+        <div class="hard-light"></div>
+        <div class="hue"></div>
+        <div class="lighten"></div>
+        <div class="luminosity"></div>
+        <div class="multiply"></div>
+        <div class="normal"></div>
+        <div class="overlay"></div>
+        <div class="saturation"></div>
+        <div class="screen"></div>
+        <div class="soft-light"></div>
+      </div>
+</body>
+</html>

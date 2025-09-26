@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>display property</title>
+    <!-- The display CSS property sets whether an element is treated as a block or inline box and the layout used for its children, such as flow layout, grid or flex  -->
+
+    <style>
+      div {
+        padding: 35px;
+      }
+      .a1 {
+        background-color: pink;
+        display: ;
+      }
+      .a2 {
+        background-color: rgb(141, 48, 64);
+        display: inline-block;
+      }
+      .a3 {
+        background-color: rgb(243, 46, 79);
+      }
+      .a4 {
+        background-color: rgb(54, 231, 90);
+        /* display: block; */
+      }
+      .box {
+        border: 2px solid black;
+        display: inline-block;
+      }
+      .box1 {
+        background-color: turquoise;
+        /* display: none; */
+        /* visibility: hidden; */
+      }
+      .box2 {
+        background-color: rebeccapurple;
+        color: aliceblue;
+        /* display: none; */
+        /* visibility: hidden; */
+      }
+      .box3 {
+        background-color: goldenrod;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Display : block / inline/inline-block</h1>
+    <p>
+      <b>Display: block;</b> takes <u>full space in width </u>
+      <br />
+      <br />
+      <b>display: inline</b> takes <u>only space required by element </u>by
+      default no margin no padding also on inline
+      <u>we cannot specify top-margin /top-padding /width etc;</u>
+      <br />
+      <br />
+      <b> display: inline-block;</b
+      ><u style="text-decoration-color: crimson">
+        similar to inline but we can specify width margin and padding
+      </u>
+    </p>
+    <br />
+    <br />
+    <div class="a1">i am boy</div>
+    <div class="a2">i am good boy</div>
+    <span class="a3">i am boy</span>
+    <span class="a4">i am good boy</span>
+    <br />
+    <hr />
+    <hr />
+    <h1>Display : none and visibility : hidden</h1>
+
+    <p>
+      <b style="color: crimson">display:none </b>
+      none me element bhi gayab / invisible ho jayega +
+      <u>uski space bhi occupy ho jayegi</u> by the next element
+      <br />
+      <br />
+      <b style="color: rgb(3, 22, 22); font-style: italic">
+        visibility:hidden
+      </b>
+      me element gayab /invisible ho jayega but uski<u
+        >space occupy <b>nhi hogi</b></u
+      >
+    </p>
+
+    <div class="box box1">BOX 1</div>
+    <div class="box box2">BOX 2</div>
+    <div class="box box3">BOX 3</div>
+  </body>
+</html>

@@ -1,0 +1,58 @@
+<!-- Named grid lines are defined using square brackets ([]) in the grid-template-columns and grid-template-rows properties. -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      .grid-container {
+        display: grid;
+        grid-template-columns: [prabh] 100px [ankitadidi] 100px [vanshbro] 100px;
+        grid-template-rows: [prabh-r] 100px [ankita-didi-r] 100px [vansh-r] 100px;
+        gap: 10px;
+      }
+
+      .grid-item {
+        padding: 20px;
+        text-align: center;
+        color: #fff;
+      }
+
+      /* Different background colors for grid items */
+      .grid-item:nth-child(1) {
+        background-color: #3498db; /* Blue */
+        grid-column: prabh / ankitadidi;
+        /* grid-column: prabh / vanshbro; */
+        grid-row: prabh-r / ankita-didi-r;
+        /* grid-row: prabh-r / vansh-r; */
+        position: relative;
+      }
+
+      .grid-item:nth-child(2) {
+        background-color: #e74c3c; /* Red */
+        grid-column: ankitadidi / vanshbro;
+        grid-row: prabh-r / ankita-didi-r;
+      }
+
+      .grid-item:nth-child(3) {
+        background-color: #2ecc71; /* Green */
+        grid-column: prabh / vanshbro;
+        grid-row: ankita-didi-r / vansh-r;
+      }
+
+      .grid-item:nth-child(4) {
+        background-color: #f39c12; /* Orange */
+        grid-column: vanshbro / col4; /* extending to a non-existent col4 */
+        grid-row: ankita-didi-r / vansh-r;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="grid-container">
+      <div class="grid-item">Item 1</div>
+      <div class="grid-item">Item 2</div>
+      <div class="grid-item">Item 3</div>
+      <div class="grid-item">Item 4</div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      .grid-container {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(3, 100px);
+        gap: 20px;
+        background: rgb(74, 72, 72);
+      }
+
+      /* Style for grid items */
+      .grid-item {
+        background-color: #3498db;
+        color: white;
+        padding: 20px;
+        text-align: center;
+      }
+
+      /* Example using grid-row-start and grid-row-end */
+      .item1 {
+        grid-row-start: 1; /* Starting from row line 1 */
+        grid-row-end: 3; /* Ending at row line 3 */
+        /* grid-row:1/5 */
+      }
+
+      /* Example using grid-column-start and grid-column-end */
+      .item2 {
+        grid-column-start: 1; /* Starting from column line 2 */
+        grid-column-end: 4; /* Ending at column line 4 */
+        /* grid-column: 1/4; */
+        grid-area: 1/4 3/2;
+      }
+
+      /* Example using grid-row and grid-column shorthand */
+      .item3 {
+        grid-row: 2 / span 2; /* Starting from row line 2, spanning 2 rows */
+        grid-column: 1 / -1; /* Starting from column line 1, spanning till the last column */
+      }
+
+      /* Example using grid-area shorthand */
+      .item4 {
+        grid-area: 3 / 2 / 4 / 4; /* Shorthand for grid-row-start / grid-column-start / grid-row-end / grid-column-end */
+      }
+    </style>
+    <title>Grid Placement Example</title>
+  </head>
+  <body>
+    <div class="grid-container">
+      <div class="grid-item item1 item1" style="background-color: red">1</div>
+      <div class="grid-item" style="background-color: green">2</div>
+      <div class="grid-item item2" style="background-color: goldenrod">3</div>
+      <div class="grid-item item3" style="background-color: plum">4</div>
+      <div class="grid-item item4" style="background-color: seagreen">5</div>
+      <div class="grid-item" style="background-color: wheat">6</div>
+      <div class="grid-item" style="background-color: hotpink">7</div>
+      <div class="grid-item" style="background-color: indianred">8</div>
+      <div class="grid-item" style="background-color: rgb(113, 155, 234)">
+        9
+      </div>
+    </div>
+  </body>
+</html>

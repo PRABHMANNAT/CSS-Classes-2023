@@ -1,0 +1,60 @@
+<!-- he display: flow-root property  it helps in containing floated elements within the parent container, preventing them from escaping and affecting the layout of surrounding elements.
+
+Here's an example demonstrating the use of display: flow-root to clear floated elements: -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    .container {
+      border: 1px solid #ccc;
+      /* Using display: flow-root to establish a new block formatting context */
+      display: flow-root;
+    }
+
+    .float-left {
+      float: left;
+      width: 100px;
+      height: 100px;
+      background-color: #f1c40f;
+      margin: 10px;
+    }
+  </style>
+  <title>display: flow-root Example</title>
+</head>
+<body>
+
+  <div class="container">
+    <div class="float-left"></div>
+    <div class="float-left"></div>
+    <div class="float-left"></div>
+  </div>
+
+  <p>This paragraph is outside the flow-root container and won't be affected by the floated elements.</p>
+
+
+<hr>
+<br><br><br><br>
+  <p style="background-color: #f1c40f;padding: 13px;">
+    In this example:
+    <br>
+    <br>The .container class uses display: flow-root to create a new block formatting context.
+    <br>
+    The .float-left class represents floated elements inside the container.
+    <br>
+    <br>
+    Without display: flow-root, floated elements might escape the container, affecting the layout of subsequent elements outside the container. Using display: flow-root ensures that the container properly contains its floated children, and subsequent elements outside the container are not influenced by the floated elements.
+    <br>
+    <br>
+    Keep in mind that display: flow-root is supported in modern browsers. If you need to support older browsers, you might consider using alternative methods for clearing floats, such as using clearfix techniques.</p>
+</body>
+</html>
+
+
+
+
+
+
+
+

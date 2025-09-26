@@ -1,0 +1,66 @@
+<html>
+  <head>
+    <title>My First Web Page</title>
+    <style>
+      body {
+        background-color: #212121;
+        color: rgb(255, 255, 204);
+        font-family: Arial;
+        text-align: center;
+        width: 100%;
+      }
+      body h1 {
+        text-shadow: 0.2em 0.2em 1em rgb(255, 255, 204);
+      }
+      div {
+        border: 0.2em dashed rgb(255, 255, 204);
+        border-radius: 100px;
+        color: #212121;
+        display: inline-block;
+        margin: 40 4% 0;
+        height: 200px;
+        transition: all 1s ease;
+        width: 200px;
+      }
+      div:hover {
+        background-color: rgba(255, 255, 204, 0.9);
+        border: 0.3em solid rgba(255, 255, 204, 0.9);
+      }
+      H1 {
+        transition: all 2s ease;
+      }
+      H1:hover {
+        transform: translate(45px, 20px);
+      }
+      #spinner:hover {
+        transform: rotate(360deg);
+      }
+
+      #skewer:hover {
+        transform: skew(10deg, 20deg);
+      }
+
+      #scaler:hover {
+        transform: scale(2);
+      }
+      #matrix:hover {
+        transform: matrix(0.586, 0.8, -0.8, 0.586, 40, 40);
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Hover over the cricles and see what they do!</h1>
+    <div id="spinner">
+      <p>I spin!</p>
+    </div>
+    <div id="skewer">
+      <p>I skew!</p>
+    </div>
+    <div id="scaler">
+      <p>I get bigger!</p>
+    </div>
+    <div id="matrix">
+      <p>Woah!</p>
+    </div>
+  </body>
+</html>

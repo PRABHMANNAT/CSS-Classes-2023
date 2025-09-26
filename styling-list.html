@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>List Styling Demo</title>
+    <style>
+      /* Remove markers */
+      .no-markers {
+        list-style: none;
+      }
+      .
+        /* Change markers to  script */
+        .gurmukhi-script {
+        list-style: gurmukhi;
+      }
+
+      .devanagari-script {
+        list-style: devanagari;
+      }
+
+      /* To Set Emoji inplace of markers*/
+      .set-emoji {
+        list-style-type: "🤡";
+      }
+
+      /* To Set image inplace of markers*/
+      .image-list {
+        list-style-image: url("https://cssreference.io/images/list-style-image.png");
+      }
+
+      /* in position outside markers are treated outside of list items*/
+
+      .outside {
+        list-style-position: outside;
+
+        border: 1px solid #0a0a0a;
+        padding: 5px;
+        margin: 4px;
+        background-color: rgb(211, 255, 171);
+      }
+
+      /*in position inside markers are treated inside of list items area*/
+      .inside {
+        list-style-position: inside;
+        border: 1px solid #0a0a0a;
+        padding: 5px;
+        margin: 4px;
+        background-color: rgb(211, 255, 171);
+      }
+    </style>
+
+    <!-- design style tag dont edit below  -->
+    <style>
+      /* Basic styling for the list */
+      body{
+        background-color: rgb(252, 232, 236);
+      }
+      ul {
+        list-style: square; /* Default marker style */
+        margin-left: 20px;
+        padding-left: 20px;
+      }
+
+      li {
+        margin-bottom: 10px;
+      }
+      .script {
+        border: 2px solid black;
+        padding: 25px;
+      }
+      .markers {
+        border: 2px solid black;
+        padding: 25px;
+      }
+      .emoji {
+        border: 2px solid black;
+        padding: 25px;
+      }
+      .img-list {
+        border: 2px solid black;
+        padding: 25px;
+      }
+      .list-style-position {
+        border: 2px solid black;
+        padding: 25px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="markers">
+      <h2>Default List</h2>
+      <ul>
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+      </ul>
+      <hr />
+      <h2>List with No Markers</h2>
+      <p>we use list-style:none usually to remove markers</p>
+      <ul class="no-markers">
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+      </ul>
+    </div>
+    <div class="script">
+      <h1 style="text-align: center; text-decoration: underline">
+        list-style: script
+      </h1>
+      <p align="center">
+        in place of script write name of any script like devanagri , gurmukhi,
+        arabic, latin etc which you want to display inplace of numbers/markers
+      </p>
+      <!-- <h2>List with Gurmukhi Script</h2>
+      <ul class="gurmukhi-script">
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+      </ul> -->
+
+      <h2>List with Devanagari Script</h2>
+      <ul class="devanagari-script">
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+      </ul>
+    </div>
+    <div class="emoji">
+      <h2 style="text-align: center; text-decoration: underline">
+        To set Emoji in place of markers
+      </h2>
+      <p>
+        to set emoji in place of markers we use
+        <b
+          ><mark style="background-color: rgb(250, 182, 222)"
+            >list-style-type:"emoji"</mark
+          >,</b
+        >
+        or other second way for this is to add this in style tag
+        <i style="color: blue">li::marker{ content:"emoji"}</i>
+      </p>
+      <ul class="set-emoji">
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+      </ul>
+    </div>
+
+    <div class="img-list">
+      <h1>The list-style-image Property</h1>
+
+      <p>
+        The list-style-image property replaces the list-item marker with an
+        image:
+      </p>
+      <ul class="image-list">
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+      </ul>
+    </div>
+    <div class="list-style-position">
+      <h1 style="text-align: center; text-decoration: overline">
+        list-style-position
+      </h1>
+      <p>
+        The list-style-position property specifies the position of the list-item
+        markers (bullet points).
+      </p>
+      <p>
+        <b style="color: rgb(14, 17, 14); font-size: large">
+          list-style-position: outside;</b
+        >
+        means that the bullet points will be outside the list item. The start of
+        each line of a list item will be aligned vertically
+      </p>
+      <br />
+      <ul class="outside">
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+      </ul>
+      <br />
+      <p>
+        <b style="color: rgb(14, 17, 14); font-size: large"
+          >list-style-position: inside;</b
+        >
+        means that the bullet points will be inside the list item. As it is part
+        of the list item, it will be part of the text and push the text at the
+        start:
+      </p>
+      <br />
+      <ul class="inside">
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+      </ul>
+      <br />
+      <p style="font-weight: 600">
+        (in inside we can apply border color etc to both marker and list items
+        where as outside its will only be applied to list items)
+      </p>
+    </div>
+  </body>
+</html>

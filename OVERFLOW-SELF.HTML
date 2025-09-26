@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style> 
+div.a {
+  /* white-space: nowrap;  */
+  width: 50px; 
+  overflow: hidden;
+  text-overflow: clip; 
+  border: 1px solid #000000;
+  background-color: PINK;
+}
+
+div.b {
+  
+  /* white-space: nowrap;  */
+  width: 50px; 
+  overflow: hidden; 
+  text-overflow: ellipsis; 
+  border: 1px solid #000000;
+  background-color: dodgerblue;
+}
+
+div.c {
+  /* white-space: nowrap;  */
+  width: 50px; 
+  word-break: break-all; 
+  border: 1px solid #000000;
+  background-color: burlywood;
+}
+</style>
+</head>
+<body>
+
+<h1>The text-overflow Property</h1>
+
+<HR>
+
+<h2>text-overflow: clip (default):</h2>
+<div class="a">HelloHHH world! LoremMM ipsum dolor sit amet consectetur adipisicing emollitia ratione?</div>
+
+<h2>text-overflow: ellipsis:</h2>
+<div class="b">Hello00  world! Hello world! Lorem ipsum dolor sit amet consectetur adipisicing emollitia ratione?</div>
+
+<h2>WORD-BREAK PROPERTY</h2>
+<div class="c">HelloOOO PRABHMANNAT world! Hello world! Lorem ipsum dolor sit amet consectetur adipisicing emollitia ratione?</div>
+
+<p><strong>Note:</strong> The text-overflow: "<em>string</em>" only works in 
+Firefox.</p>
+
+</body>
+</html>

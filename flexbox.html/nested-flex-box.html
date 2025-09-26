@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>.container {
+        display: flex;
+        flex-flow: row;
+        min-height: 50px;
+        
+      }
+      .left {
+        flex: 1;
+        background-color: blue;
+      }
+      .main {
+        width: 60%;
+        background-color: red;
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+      }
+      .col {
+        margin: 2px;
+      }
+      .top {
+      
+          background: yellow;
+        }
+      .middle {
+      
+          background: pink;
+        }
+      .bottom {
+      
+          background: cyan;
+        }
+      
+      .right {
+        flex:2;
+        background-color: green;
+      }</style>
+</head>
+<body>
+    <div class="container">
+        <nav class="nav left">left</nav>
+        <section class="main">
+          <div class="col top">a</div>
+          <div class="col middle">b</div>
+          <div class="col bottom">c</div>
+        </section>
+        <nav class="nav right">right</nav>
+      </div>
+</body>
+</html>

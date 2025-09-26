@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>/* Flex Container */
+        .flex-container {
+            display: flex;
+            height: 6em;
+            background: #def;
+        }
+        
+        /* Align-self */
+        .auto {
+            align-self: auto;
+        }
+        .flex-start {
+            align-self: flex-start;
+        }
+        .flex-end {
+            align-self: flex-end;
+        }
+        .center {
+            align-self: center;
+        }
+        .stretch {
+            align-self: stretch;
+        }
+        .baseline {
+            align-self: baseline;
+        }
+        
+        /* Flex Items */
+        .flex-item {
+            text-align: center;
+            background: gray;
+            border: 1px solid black;
+            color: white;
+            padding: 0.5em;
+            box-sizing: border-box;
+            flex-basis: 20%;
+        }
+        
+        /* Global style */
+        h2 {
+            text-align: center;
+            margin:1em 0 0;
+        }</style>
+</head>
+<body>
+    <h2>align-self: &lt;value&gt;;</h2>
+<div class="flex-container">
+	<div class="flex-item flex-start">flex-start</div>
+	<div class="flex-item flex-end">flex-end</div>
+	<div class="flex-item center">center</div>
+	<div class="flex-item stretch">stretch</div>
+	<div class="flex-item baseline">baseline</div>
+</div>
+</body>
+</html>

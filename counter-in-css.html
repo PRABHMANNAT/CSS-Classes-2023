@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    *{
+        background-color: blanchedalmond;
+        margin-left: 12px;
+        margin-top: 12px;
+    }
+    /* Reset the counter for the entire document */
+    body {
+      counter-reset: section;
+    }
+
+    /* Style for the section headings */
+    h2::before {
+      counter-increment: section;
+      content: "Section " counter(section) ":0 ";
+      font-weight: bold;
+    }
+
+    /* Style for the subsection headings */
+    h3::before {
+      counter-increment: subsection;
+      content: counter(section) "" counter(subsection) " ";
+      font-weight: normal;
+    }
+
+    /* Example styling for the content */
+    p {
+      margin: 0;
+    }
+  </style>
+  <title>CSS Counter Example</title>
+</head>
+<body>
+
+<div style="border:2px solid black;padding: 10px;background-color: darkslategray;color: white;">The counter-reset property is used on the body element to reset the counter named "section" to 0 for the entire document.
+    <br>
+    <br>
+    The counter-increment property is used on h2 and h3 elements to increment the counters named "section" and "subsection" respectively.
+    <br>
+    <br>
+    The content property is then used to display the current value of the counters before the content of the headings.</div>
+
+<hr>
+  <h2>Introduction</h2>
+  <p>This is the introduction to the document.</p>
+
+  <h2>Main Section</h2>
+  <p>This is the content of the main section.</p>
+
+  <h3>Subsection A</h3>
+  <p>This is the content of subsection A.</p>
+
+  <h3>Subsection B</h3>
+  <p>This is the content of subsection B.</p>
+
+  <h2>Conclusion</h2>
+  <p>This is the conclusion of the document.</p>
+
+
+
+
+</body>
+</html>

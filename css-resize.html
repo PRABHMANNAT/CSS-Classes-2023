@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        margin: 50px AUTO;
+        font-family: "Lato";
+        font-weight: 300;
+        width: 500px;
+      }
+
+      .both {
+        resize: both;
+      }
+      .vert {
+        resize: vertical;
+      }
+      .horiz {
+        resize: horizontal;
+      }
+      .none {
+        resize: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div style="padding: 45px">
+      <form action="#" method="post">
+        <h2>Vertical Only</h2>
+        <textarea rows="5" cols="50" class="vert"></textarea>
+
+        <h2>Horizontal Only</h2>
+        <textarea rows="5" cols="50" class="horiz"></textarea>
+
+        <h2>Both</h2>
+        <textarea rows="5" cols="50" class="both"></textarea>
+
+        <h2>No Resizing</h2>
+        <textarea rows="5" cols="50" class="none"></textarea>
+      </form>
+    </div>
+  </body>
+</html>

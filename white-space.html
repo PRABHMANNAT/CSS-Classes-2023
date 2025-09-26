@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+      }
+      B {
+        color: rgb(254, 58, 58);
+      }
+
+      .container {
+        border: 1px solid #333;
+        padding: 10px;
+        margin-bottom: 20px;
+      }
+
+      .normal {
+        white-space: normal;
+      }
+
+      .nowrap {
+        white-space: nowrap;
+      }
+
+      .pre {
+        white-space: pre;
+      }
+
+      .pre-line {
+        white-space: pre-line;
+      }
+
+      .pre-wrap {
+        white-space: pre-wrap;
+      }
+    </style>
+    <title>Whitespace Properties Example</title>
+  </head>
+  <body>
+    <h1>Whitespace Properties Example</h1>
+
+    <div class="container normal">
+      <p>
+        This is a paragraph with <b>normal white-space </b> property. It allows
+        the text to wrap according to the container's width.
+      </p>
+    </div>
+
+    <div class="container nowrap">
+      <p>
+        This is a paragraph with <b>nowrap white-space </b>property. It prevents
+        the text from wrapping, causing it to overflow the container.
+      </p>
+    </div>
+
+    <div class="container pre">
+      <p>
+        This is a paragraph with <b>pre white-space</b> property. It preserves
+        both spaces and line breaks. This text will be displayed exactly as it
+        is in the HTML code.
+      </p>
+    </div>
+
+    <div class="container pre-line">
+      <p>
+        This is a paragraph with <b>pre-line white-space</b> property. It
+        preserves space but     collapses multiple spaces and respects line breaks
+        in the text.
+      </p>
+    </div>
+
+    <div class="container pre-wrap">
+      <p>
+        This is a paragraph with <b>pre-wrap </b>white-space property. It
+        preserves both spaces and line breaks, but it allows the text  to wrap
+        when it reaches the container's width.
+      </p>
+    </div>
+  </body>
+</html>

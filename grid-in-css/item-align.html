@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grid Alignment Example</title>
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+      }
+
+      .grid-container {
+        display: grid;
+        grid-template-columns: repeat(3, 100px);
+        grid-gap: 10px;
+        border: 2px solid #333;
+        padding: 10px;
+      }
+
+      .grid-item {
+        background-color: #ddd;
+        padding: 20px;
+        text-align: center;
+      }
+
+      /* Align items vertically in the grid */
+      .align-items-center {
+        align-items: center;
+      }
+
+      /* Align items horizontally in the grid */
+      .justify-items-center {
+        justify-items: center;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Grid Alignment Example</h2>
+
+    <!-- Grid Container with Default Alignment -->
+    <div class="grid-container">
+      <div class="grid-item">Item 1</div>
+      <div class="grid-item">Item 2</div>
+      <div class="grid-item">Item 3</div>
+    </div>
+    <br />
+    <!-- Grid Container with Vertical Alignment Center -->
+    <div class="grid-container align-items-center">
+      <div class="grid-item">Item 1</div>
+      <div class="grid-item">Item 2</div>
+      <div class="grid-item">Item 3</div>
+    </div>
+    <br />
+    <!-- Grid Container with Horizontal Alignment Center -->
+    <div class="grid-container justify-items-center">
+      <div class="grid-item">Item 1</div>
+      <div class="grid-item">Item 2</div>
+      <div class="grid-item">Item 3</div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      .grid-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(120px, 2fr));
+
+        gap: 10px;
+      }
+
+      .grid-item {
+        background-color: #3498db; /* Blue */
+        color: #fff;
+        padding: 20px;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="grid-container">
+      <div class="grid-item">
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin euismod
+          lectus auctor, suscipit odio vel, tempor sem.
+        </p>
+      </div>
+      <div class="grid-item">
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin euismod
+          lectus auctor, suscipit odio vel, tempor sem.
+        </p>
+      </div>
+      <div class="grid-item">
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin euismod
+          lectus auctor, suscipit odio vel, tempor sem.
+        </p>
+      </div>
+      <div class="grid-item">
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin euismod
+          lectus auctor, suscipit odio vel, tempor sem.
+        </p>
+      </div>
+      <div class="grid-item">
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin euismod
+          lectus auctor, suscipit odio vel, tempor sem.
+        </p>
+      </div>
+      <div class="grid-item">
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin euismod
+          lectus auctor, suscipit odio vel, tempor sem.
+        </p>
+      </div>
+    </div>
+    <div>
+      <br />
+      <br />
+      <br /><br />
+      minmax() function in CSS Grid is used to define a size range for grid
+      tracks. It takes two parameters: a minimum size and a maximum size. The
+      browser will then allocate space within this range based on available
+      space.
+      <br />
+      <br />
+      <br />
+      The minmax(100px, 1fr) is used in the grid-template-columns. It means each
+      column will have a minimum size of 100px and a maximum size of 1fr (one
+      fractional unit, taking up available space). auto-fill is used to
+      automatically create as many columns as possible based on the available
+      space.
+    </div>
+  </body>
+</html>

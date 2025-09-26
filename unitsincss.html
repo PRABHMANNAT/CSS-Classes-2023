@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Viewport Units Demo</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .box {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      color: white;
+      text-align: center;
+      border: 2px solid #333;
+    }
+
+    .vw-box {
+      width: 20vw; /* 20% of viewport width */
+      height: 20vw; /* 20% of viewport width */
+      background-color: #4caf50; /* Green */
+    }
+
+    .vh-box {
+      width: 20vh; /* 20% of viewport height */
+      height: 20vh; /* 20% of viewport height */
+      background-color: #2196f3; /* Blue */
+    }
+
+    .vmin-box {
+      width: 20vmin; /* 20% of smaller viewport dimension */
+      height: 20vmin;
+      background-color: #ff9800; /* Orange */
+    }
+
+    .vmax-box {
+      width: 20vmax; /* 20% of larger viewport dimension */
+      height: 20vmax;
+      background-color: #f44336; /* Red */
+    }
+  </style>
+</head>
+<body>
+  <h1 style="text-align: center; margin: 20px 0;">CSS Viewport Units Demo</h1>
+  <div class="container">
+    <div class="box vw-box">20vw</div>
+    <div class="box vh-box">20vh</div>
+    <div class="box vmin-box">20vmin</div>
+    <div class="box vmax-box">20vmax</div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      .grid-container {
+        display: grid;
+        /* Define three columns with a fixed width */
+        grid-template-columns: 100px 120px 123px;
+        /* grid-template-columns: 100px 123px 123px; */
+        /* Define four rows with a fixed height */
+        grid-template-rows: 50px 100px 150px 1fr;
+        /* Add some gap between rows and columns */
+        grid-gap: 40px 30px;
+        /* grid-gap:20px 130px; */
+        /* short-hand grid gap : row column; */
+      }
+
+      /* Style for grid items */
+      .grid-item {
+        background-color: #3498db;
+        color: white;
+        padding: 20px;
+        text-align: center;
+      }
+    </style>
+    <title>Grid Building with Rows and Columns</title>
+  </head>
+  <body>
+    <div class="grid-container">
+      <div class="grid-item" style="background-color: red">1</div>
+      <div class="grid-item" style="background-color: green">2</div>
+      <div class="grid-item" style="background-color: goldenrod">3</div>
+      <div class="grid-item" style="background-color: plum">4</div>
+      <div class="grid-item" style="background-color: seagreen">5</div>
+      <div class="grid-item" style="background-color: wheat">6</div>
+      <div class="grid-item" style="background-color: hotpink">7</div>
+      <div class="grid-item" style="background-color: indianred">8</div>
+      <div class="grid-item" style="background-color: rgb(113, 155, 234)">
+        9
+      </div>
+    </div>
+  </body>
+</html>

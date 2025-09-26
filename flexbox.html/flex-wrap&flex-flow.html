@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flex Wrap Example</title>
+  <style>
+    /* Flex container */
+    .flex-container {
+      display: flex;
+      border: 2px solid #333;
+      padding: 10px;
+    }
+
+    /* Flex items */
+    .flex-item {
+      width: 100px;
+      height: 100px;
+      margin: 5px;
+      background-color: #3498db;
+      color: #fff;
+      text-align: center;
+      line-height: 100px;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Different flex-wrap properties */
+    .nowrap {
+      flex-wrap: wrap-reverse;
+    }
+
+    .wrap {
+      flex-wrap: wrap;
+    }
+
+    .wrap-reverse {
+      flex-wrap: wrap-reverse;
+    }
+
+    /* Flex flow shorthand property */
+    .row-wrap {
+      flex-flow: row nowrap;
+    }
+
+    .column-wrap-reverse {
+      flex-flow: column wrap;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Flex Wrap Example</h2>
+
+  <div class="flex-container nowrap">
+    <div class="flex-item">1</div>
+    <div class="flex-item">2</div>
+    <div class="flex-item">3</div>
+    <div class="flex-item">1</div>
+    <div class="flex-item">2</div>
+    <div class="flex-item">3</div>
+    <div class="flex-item">1</div>
+    <div class="flex-item">2</div>
+    <div class="flex-item">3</div>
+  </div>
+
+  <div class="flex-container wrap">
+    <div class="flex-item">4</div>
+    <div class="flex-item">5</div>
+    <div class="flex-item">6</div>
+    <!-- <div class="flex-item">4</div>
+    <div class="flex-item">5</div>
+    <div class="flex-item">6</div> -->
+    <!-- <div class="flex-item">4</div>
+    <div class="flex-item">5</div>
+    <div class="flex-item">6</div> -->
+  </div>
+
+  <div class="flex-container wrap-reverse">
+    <div class="flex-item">7</div>
+    <div class="flex-item">8</div>
+    <div class="flex-item">9</div>
+    <!-- <div class="flex-item">7</div>
+    <div class="flex-item">8</div>
+    <div class="flex-item">9</div> -->
+  </div>
+
+  <div class="flex-container row-wrap">
+    <div class="flex-item">10</div>
+    <div class="flex-item">11</div>
+    <div class="flex-item">12</div>
+    <div class="flex-item">11</div>
+    <div class="flex-item">12</div>
+    <div class="flex-item">11</div>
+    <div class="flex-item">12</div>
+  </div>
+
+  <div class="flex-container column-wrap-reverse">
+    <div class="flex-item">13</div>
+    <div class="flex-item">14</div>
+    <div class="flex-item">15</div>
+  </div>
+
+  <div><P>`flex-wrap` property is used to control whether the flex container should wrap the flex items or not. 
+    <br>
+    <br>
+    <br>The `flex-flow` property is a shorthand property for setting both the `flex-direction` and `flex-wrap` properties.
+
+<ul>
+    <li>`flex-wrap: nowrap` prevents the items from wrapping to the next line.</li>
+    <li>flex-wrap: wrap` allows the items to wrap to the next line if necessary.</li>
+    <li>`flex-wrap: wrap-reverse` wraps the items in reverse order.</li>
+    <li>flex-flow: row wrap` sets the direction to row and allows wrapping.</li>
+    <li>`flex-flow: column wrap-reverse` sets the direction to column and wraps in reverse order.</li>
+  
+</ul>
+
+</P></div>
+</body>
+</html>
+```
+

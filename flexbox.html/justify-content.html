@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Justify Content Example</title>
+  <style>
+    /* Flex container */
+    .flex-container {
+      display: flex;
+      border: 2px solid #333;
+      padding: 10px;
+      margin-bottom: 20px;
+      height: 300px;
+    }
+
+    /* Flex items */
+    .flex-item {
+      width: 50px;
+      height: 50px;
+      margin: 5px;
+      background-color: #3498db;
+      color: #fff;
+      text-align: center;
+      line-height: 50px;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Different justify-content values */
+    .flex-start {
+  
+     
+  
+      
+      justify-content: flex-start;
+      /* justify-content: space-between; */
+      /* justify-content: space-around; */
+    }
+
+    .flex-end {
+      justify-content: flex-end;
+    }
+
+    .center {
+      justify-content: center;
+    }
+
+    .space-between {
+      justify-content: space-between;
+    }
+
+    .space-around {
+      justify-content: space-around;
+    }
+
+    .space-evenly {
+      justify-content: space-evenly;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Justify Content Example</h2>
+
+  <div class="flex-container flex-start">
+    <div class="flex-item">1</div>
+    <!-- <div class="flex-item">2</div>
+    <div class="flex-item">3</div> -->
+  </div>
+
+  <div class="flex-container flex-end">
+    <div class="flex-item">4</div>
+    <div class="flex-item">5</div>
+    <div class="flex-item">6</div>
+  </div>
+
+  <div class="flex-container center">
+    <div class="flex-item">7</div>
+    <div class="flex-item">8</div>
+    <div class="flex-item">9</div>
+  </div>
+
+  <div class="flex-container space-between">
+    <div class="flex-item">10</div>
+    <div class="flex-item">11</div>
+    <div class="flex-item">12</div>
+  </div>
+
+  <div class="flex-container space-around">
+    <div class="flex-item">13</div>
+    <div class="flex-item">14</div>
+    <div class="flex-item">15</div>
+  </div>
+
+  <div class="flex-container space-evenly">
+    <div class="flex-item">16</div>
+    <div class="flex-item">17</div>
+    <div class="flex-item">18</div>
+  </div>
+<div><p> justify-content property in CSS Flexbox is used to align the flex items along the main axis of the flex container.
+
+    <br>
+    <ul>
+        <li>justify-content: flex-start aligns items to the start of the flex container.</li>
+        <li>justify-content: flex-end aligns items to the end of the flex container.</li>
+        <li>justify-content: center centers items along the main axis.</li>
+        <li>justify-content: space-between evenly distributes items along the main axis with space between them.</li>
+        <li>justify-content: space-around evenly distributes items along the main axis with space around them.</li>
+        <li>justify-content: space-evenly evenly distributes items along the main axis with equal space around them.</li>
+    </ul>
+    
+
+
+
+
+
+</p></div>
+</body>
+</html>

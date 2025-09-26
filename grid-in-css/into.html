@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        b{
+            color: rgb(196, 21, 21);
+        }
+        i{
+           font-size: 21px;
+           font-style: normal;
+           background-color: darkred;
+           color: aliceblue;
+        }
+     
+    </style>
+</head>
+<body>
+    <img src="https://www.freecodecamp.org/news/content/images/2020/06/1_B80r8wi2JB9HIrCIYJggxg.png" width="434px">
+    <hr>
+    <p>
+<ol style="padding: 23px; ">
+ <li><b>Grid Container:</b>
+   - The element on which you apply the `display: grid;` property. It becomes the grid container, and its direct children become grid items.
+
+ </li>
+<li style="margin-top: 23px;";><b>Grid Item:</b>
+    - The children of the grid container are referred to as grid items.</li>
+<li style="margin-top: 23px;";><b>Grid Line:</b>
+    - The dividing lines that make up the structure of the grid. Grid lines can be vertical or horizontal.</li>
+<li style="margin-top: 23px;";><b>Grid Track:</b>
+    - The space between two adjacent grid lines either horizontally (row track) or vertically (column track)</li>
+<li style="margin-top: 23px;";><b>Grid Cell:</b>
+    - The intersection of a row and a column is called a grid cell</li>
+<li style="margin-top: 23px;";><b>Grid Area:</b>
+    - A rectangular area created by the intersection of one or more rows and columns</li>
+<li style="margin-top: 23px;";><b>Grid Gap:</b>
+    - The space between grid items, rows, or columns. It includes both row gap and column gap</li>
+<li style="margin-top: 23px;";><b>Grid Line Number:</b>
+    - A numeric identifier for a specific grid line</li>
+    <hr>
+<p>
+   <h1>CSS Grid  properties </h1>
+
+<h3><b>Container Properties:</b></h3>
+  <i>display:</i>  Defines the element as a grid container.
+  <br>
+  <br>
+ <i>grid-template-rows and grid-template-columns:</i> Specifies the size of the rows and columns in the grid.
+ <br>
+ <br>
+  <i>grid-template-areas:</i> Defines the layout of named grid areas.
+  <br>
+ <br>
+   <i style="background-color: darkolivegreen;color: aliceblue;> grid template</i> Shorthand for defining rows, columns, and areas in one property.
+   <br>
+ <br>
+ <i> grid-auto-rows and grid-auto-columns</i>   Sets the size of implicitly created rows and columns.
+   <br>
+ <br>
+  <i> grid-auto-flow</i> Defines how the auto-placement algorithm works for the grid items.
+   <br>
+ <br>
+  <i style="background-color: darkolivegreen;color: aliceblue;> `grid`</i> - Shorthand for `grid-template-rows`, `grid-template-columns`, and `grid-template-areas`.
+
+<h3><b>Item Properties:</b></h3>
+  <i>-`grid-row-start`, `grid-row-end`, `grid-column-start`, `grid-column-end`: </i> Specifies where a grid item should be placed in terms of grid lines.
+   <br>
+ <br>
+  <i  style="background-color: darkolivegreen;color: aliceblue;> - `grid-row` and `grid-column`</i> Shorthand for specifying the start and end lines for both rows and columns.
+   <br>
+ <br>
+  <i  style="background-color: darkolivegreen;color: aliceblue;> `grid-area`</i> Shorthand for `grid-row-start`, `grid-column-start`, `grid-row-end`, and `grid-column-end`.
+   <br>
+ <br>
+  <i>-`order`:</i>  Sets the order in which a grid item is placed inside the grid.
+
+<h3><b>Alignment Properties:</b></h3>
+   <i>`justify-items`: </i>Aligns the content of grid items along the inline (row) axis.
+   <br>
+ <br>
+  <i>-`align-items`:</i>  Aligns the content of grid items along the block (column) axis.
+   <br>
+ <br>
+  <i style="background-color: darkolivegreen;color: aliceblue;> `place-items`</i> Shorthand for `justify-items` and `align-items`.
+   <br>
+ <br>
+  <i>-`justify-content`</i>  Aligns the grid along the inline (row) axis.
+   <br>
+ <br>
+  <i> `align-content` </i>Aligns the grid along the block (column) axis.
+   <br>
+ <br>
+  <i style="background-color: darkolivegreen;color: aliceblue;>`place-content`</i>  Shorthand for `justify-content` and `align-content`.
+   <br>
+ <br>
+   <i>`justify-self`</i> Aligns a grid item inside a cell along the inline (row) axis.
+   <br>
+ <br>
+  <i>`align-self`: </i> Aligns a grid item inside a cell along the block (column) axis.
+   <br>
+   <br>
+
+   <i style="background-color: darkolivegreen;color: aliceblue;>-`place-self`</i> Shorthand for `justify-self` and `align-self`.
+
+<h3><b>Gap Properties</b></h3>
+   <i>grid-row-gap and grid-column-gap</i> Sets the size of the gap between rows and columns.
+   <br>
+   <br>
+   <i style="background-color: darkolivegreen;color: aliceblue;">grid-gap</i> Shorthand for `grid-row-gap` and `grid-column-gap`.
+   <br>
+   <br> <br>
+   <br>
+These properties provide fine-grained control over the layout, placement, and alignment of items within a grid. Understanding how to use these properties allows for powerful and flexible grid-based designs.
+</p>
+</body>
+</html>

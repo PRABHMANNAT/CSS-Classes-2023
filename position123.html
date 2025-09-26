@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>position</title>
+    <style>
+      html {
+        font: 1em/1.4 "HelveticaNeue", "Helvetica Neue", Helvetica, Arial,
+          sans-serif;
+      }
+
+      .authors dt {
+        margin: 0;
+        background-color: rgb(131, 181, 209);
+        padding: 5px;
+        border-radius: 3px;
+        margin: 1em 0;
+        position: sticky;
+        top: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- POSITION STATIC(DEFAULT)/RELATIVE/ABSOLUTE/FIXED/STICKY -->
+    <!-- WORK ALONG LEFT / RIGHT/ TOP/ BOTTOM ALSO WE CAN'T THESE PROPERTIES IN STATIC POSITION-->
+    <div class="wrapper">
+      <h1>CSS STICKY PROPERTY DEMO</h1>
+
+      <dl class="authors">
+        <dt>A</dt>
+        <dd>John Allsopp</dd>
+        <dd>Rachel Andrew</dd>
+        <dd>Paul Annett</dd>
+        <dd>Relly Annett-Baker</dd>
+        <dd>Jake Archibald</dd>
+        <dd>Tom Ashworth</dd>
+        <dt>B</dt>
+        <dd>Ashley Baxter</dd>
+        <dd>Darren Beale</dd>
+        <dd>Gavin Bell</dd>
+        <dd>Frances Berriman</dd>
+        <dd>Kimberley Blessing</dd>
+        <dd>Paul Boag</dd>
+        <dd>Ben Bodien</dd>
+        <dd>Jina Bolton</dd>
+        <dd>Mark Boulton</dd>
+        <dd>Emma Boulton</dd>
+        <dd>Cennydd Bowles</dd>
+        <dd>Ross Bruniges</dd>
+        <dd>Andy Budd</dd>
+        <dd>Heather Burns</dd>
+        <dt>C</dt>
+        <dd>Dan Cederholm</dd>
+        <dd>Andy Clarke</dd>
+        <dd>Geri Coady</dd>
+        <dd>Dave Collins</dd>
+        <dd>Simon Collison</dd>
+        <dd>Rebecca Cottrell</dd>
+        <dd>Chris Coyier</dd>
+        <dd>Matt Curry</dd>
+        <dt>D</dt>
+        <dd>Mike Davies</dd>
+        <dd>Brendan Dawes</dd>
+        <dd>Inayaili de León Persson</dd>
+        <dd>Anna Debenham</dd>
+        <dd>Sophie Dennis</dd>
+        <dd>David DeSandro</dd>
+        <dd>Dustin Diaz</dd>
+        <dd>Dan Donald</dd>
+        <dd>Hannah Donovan</dd>
+        <dd>Natalie Downe</dd>
+        <dd>Mike Davies</dd>
+        <dd>Brendan Dawes</dd>
+        <dd>Inayaili de León Persson</dd>
+        <dd>Anna Debenham</dd>
+        <dd>Sophie Dennis</dd>
+        <dd>David DeSandro</dd>
+        <dd>Dustin Diaz</dd>
+        <dd>Dan Donald</dd>
+        <dd>Hannah Donovan</dd>
+        <dd>Natalie Downe</dd>
+        <dd>Mike Davies</dd>
+        <dd>Brendan Dawes</dd>
+        <dd>Inayaili de León Persson</dd>
+        <dd>Anna Debenham</dd>
+        <dd>Sophie Dennis</dd>
+        <dd>David DeSandro</dd>
+        <dd>Dustin Diaz</dd>
+        <dd>Dan Donald</dd>
+        <dd>Hannah Donovan</dd>
+        <dd>Natalie Downe</dd>
+        <dd>Mike Davies</dd>
+        <dd>Brendan Dawes</dd>
+        <dd>Inayaili de León Persson</dd>
+        <dd>Anna Debenham</dd>
+        <dd>Sophie Dennis</dd>
+        <dd>David DeSandro</dd>
+        <dd>Dustin Diaz</dd>
+        <dd>Dan Donald</dd>
+        <dd>Hannah Donovan</dd>
+        <dd>Natalie Downe</dd>
+        <dd>Mike Davies</dd>
+        <dd>Brendan Dawes</dd>
+        <dd>Inayaili de León Persson</dd>
+        <dd>Anna Debenham</dd>
+        <dd>Sophie Dennis</dd>
+        <dd>David DeSandro</dd>
+        <dd>Dustin Diaz</dd>
+        <dd>Dan Donald</dd>
+        <dd>Hannah Donovan</dd>
+        <dd>Natalie Downe</dd>
+        <dd>Mike Davies</dd>
+        <dd>Brendan Dawes</dd>
+        <dd>Inayaili de León Persson</dd>
+        <dd>Anna Debenham</dd>
+        <dd>Sophie Dennis</dd>
+        <dd>David DeSandro</dd>
+        <dd>Dustin Diaz</dd>
+        <dd>Dan Donald</dd>
+        <dd>Hannah Donovan</dd>
+        <dd>Natalie Downe</dd>
+        <dt>E</dt>
+        <dd>James Edwards</dd>
+        <dd>Eric Eggert</dd>
+        <dd>Josh Emerson</dd>
+        <dd>James Edwards</dd>
+        <dd>Eric Eggert</dd>
+        <dd>Josh Emerson</dd>
+        <dd>James Edwards</dd>
+        <dd>Eric Eggert</dd>
+        <dd>Josh Emerson</dd>
+        <dd>James Edwards</dd>
+        <dd>Eric Eggert</dd>
+        <dd>Josh Emerson</dd>
+        <dd>James Edwards</dd>
+        <dd>Eric Eggert</dd>
+        <dd>Josh Emerson</dd>
+        <dd>James Edwards</dd>
+        <dd>Eric Eggert</dd>
+        <dd>Josh Emerson</dd>
+        <dd>James Edwards</dd>
+        <dd>Eric Eggert</dd>
+        <dd>Josh Emerson</dd>
+        <dd>James Edwards</dd>
+        <dd>Eric Eggert</dd>
+        <dd>Josh Emerson</dd>
+        <dd>James Edwards</dd>
+        <dd>Eric Eggert</dd>
+        <dd>James Edwards</dd>
+        <dd>Eric Eggert</dd>
+        <dd>Josh Emerson</dd>
+        <dd>James Edwards</dd>
+        <dd>Eric Eggert</dd>
+        <dd>Josh Emerson</dd>
+        <dd>James Edwards</dd>
+        <dd>Eric Eggert</dd>
+        <dd>Josh Emerson</dd>
+        <dd>James Edwards</dd>
+        <dd>Eric Eggert</dd>
+        <dd>Josh Emerson</dd>
+        <dd>James Edwards</dd>
+        <dd>Eric Eggert</dd>
+        <dd>Josh Emerson</dd>
+        <dd>James Edwards</dd>
+        <dd>Eric Eggert</dd>
+        <dd>Josh Emerson</dd>
+      </dl>
+    </div>
+  </body>
+</html>

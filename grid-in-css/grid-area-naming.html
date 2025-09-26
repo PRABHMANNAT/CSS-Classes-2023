@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      .grid-container {
+        display: grid;
+        grid-template-columns: repeat(3, 100px);
+        grid-template-rows: repeat(3, 100px);
+        gap: 10px;
+        grid-template-areas:
+          "header header header"
+          "main main sidebar "
+          "footer footer footer";
+      }
+
+      .grid-item {
+        padding: 20px;
+        text-align: center;
+        color: #fff;
+      }
+
+      /* Assigning grid areas to grid items */
+      .grid-item:nth-child(1) {
+        grid-area: header;
+        background-color: #3498db; /* Blue */
+      }
+
+      .grid-item:nth-child(2) {
+        grid-area: main;
+        background-color: #e74c3c; /* Red */
+      }
+
+      .grid-item:nth-child(3) {
+        grid-area: sidebar;
+        background-color: #2ecc71; /* Green */
+      }
+
+      .grid-item:nth-child(4) {
+        grid-area: footer;
+        background-color: #f39c12; /* Orange */
+      }
+    </style>
+  </head>
+  <body>
+    <div class="grid-container">
+      <div class="grid-item">Header</div>
+      <div class="grid-item">Main Content</div>
+      <div class="grid-item">Sidebar</div>
+      <div class="grid-item">Footer</div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+<!-- only customize in first styling tag -->
+    <style>
+
+body {
+      font-family: Arial, sans-serif;
+    
+    }
+
+    .box {
+      border: 1px solid #333;
+      padding: 20px;
+    
+    }
+
+    .box1 {
+      border: 1px solid #333;
+      padding: 20px;
+      margin: 20px;
+      background-color: rgb(189, 251, 230);
+    }
+    
+    .box2 {
+      background-color: rgb(242, 206, 212);
+      border: 1px solid #333;
+      padding: 20px;
+      margin: 40px;
+    }
+
+    .no-margin-collapse {
+      margin-bottom: 0;
+    }
+
+    </style>
+
+
+
+
+
+    <!-- designing part below -->
+    <style>
+    html, body {
+        margin: 0;
+        padding: 0;
+        font-family: Helvetica, sans-serif;
+      }
+      
+      h1 {
+        text-align: center;
+        font-size: 4em;
+        text-align: center;
+        color: rgba(40, 12, 9, 0.8);
+      }
+      
+      p {
+        margin-left: 30px;
+      }
+      
+      div p:last-child {
+        margin-bottom: 50px;
+      }
+      
+      .wrapper {
+        width: 90%;
+        margin: 50px auto;
+      }
+      
+     
+    
+      </style>
+</head>
+<body>
+   
+<h1>CSS Margin Collapsing</h1>
+
+<div class="wrapper">
+  <div>
+    <h2>Definition :</h2>
+    <p>The top and bottom margins of blocks are sometimes combined (collapsed) into a single margin that is equal to the largest of the two margins, a behavior known as margin collapsing. Note that the margins of floating and absolutely positioned elements never collapse.
+        
+        <ul type="square">
+            <li>This does not happen on left and right margins! Only top and bottom margins!.</li>
+        <li>Margins of floating and absolutely positioned elements never collapse</li></ul></p>
+  </div>
+
+  <div>
+   
+    <p>Note that the border or padding should be applied to the parent div because a border on the paragraph would not stop the margins from collapsing, since the paragraph’s margin is outside of the border.</p>
+  </div>
+
+  <div>
+    <h3>Empty blocks</h3>
+    <p>If there is no border, padding, inline content, height, or min-height to separate a block's margin-top from its margin-bottom, then its top and bottom margins collapse.</p>
+  </div>
+
+  <div>
+    <h3>Negative margins</h3>
+    <p>When negative margins are involved, the size of the collapsed margin is the sum of the largest positive margin and the smallest (most negative) negative margin.</p>
+
+    <p>Ex: 50px + (-25px) = 25px</p>
+
+    <p>If the sum of both margins is a negative value than later element will overlap over the first element.</p>
+
+    <p>And if both margins are negative? The same rule holds as if both were positive. However, the margin that collapses is the bigger negative of the two rather than the one that is closest to being positive. For example, if one margin is -25px and the other is -50px, then -50px will be the margin.</p>
+  </div>
+
+  <div>
+    <h3>Floats & Position: absolute</h3>
+    <p>Margins of floating and absolutely positioned elements never collapse.</p>
+  </div>
+<hr style="border:2px dotted black">
+<br>
+<br>
+  
+
+
+  <h1> Example</h1>
+
+  <div class="box1">
+    <p>give different margin to the box.</p>
+  </div>
+
+  <div class="box2">
+    <p>After adjusting margin go to inspect window and see margin between element using box model.</p>
+  </div>
+
+  <div class="box no-margin-collapse">
+    <p>This is a paragraph inside a box with margin-bottom set to 0.</p>
+  </div>
+
+  <div class="box">
+    <p>This is another paragraph inside a box.</p>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      p::before {
+        content: "hello world";
+        background-color: black;
+        color: aliceblue;
+      }
+      p::after {
+        content: "hello world";
+        background-color: black;
+        color: aliceblue;
+      }
+
+      /* Define a class for the container element */
+      .container {
+        position: relative;
+        width: 255px;
+        height: 134px;
+        border: 2px solid black;
+      }
+.container:before{
+  content:"This is a div before pseudoelement.";
+  background-color: black;
+        color: aliceblue;
+}
+      /* Style the before pseudo-element */
+      .container:before {
+        content: url("path/to/before-image.jpg"); /* Specify the path to your image */
+        position: absolute;
+        top: 0;
+        left: 0;
+      }
+
+      /* Style the after pseudo-element */
+      .container:after {
+        content: url("path/to/after-image.jpg"); /* Specify the path to your image */
+        position: absolute;
+        bottom: 0;
+        right: 0;
+      }
+    </style>
+  </head>
+  <body>
+ 
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem, quae?
+      Vel porro aspernatur reprehenderit doloremque aliquam, maiores quibusdam.
+      Molestiae animi aut ipsa est tenetur sint rerum a fugiat officia facilis.
+   
+    </p>
+
+    <div class="container" style="box-shadow: 12px 12px palevioletred">
+      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Sint placeat
+      velit asperiores commodi eveniet nesciunt error qui, hic tempora iusto
+      expedita eos doloremque iure illo tenetur voluptates alias. Itaque,
+      nesciunt.
+    </div>
+  </body>
+</html>
